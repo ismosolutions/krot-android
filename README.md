@@ -2,8 +2,10 @@
 
 Official mirror of the Krot VPN Android app (app.krot.vpn), for phones without Google Play.
 
-Get the newest version from [Releases](../../releases/latest). krot-arm64.apk fits almost every phone from the last 8 years; krot-arm32.apk is for older phones. Each release lists the SHA-256 of every APK in SHA256SUMS.txt, so you can check the file.
+**Google Play is the main place to get the app:** https://play.google.com/store/apps/details?id=app.krot.vpn
 
-Official site: https://krotvpn.org. Google Play is the main place to get the app; this page is a backup.
+No Google Play? Get the newest APK from [Releases](../../releases/latest). krot-arm64.apk fits almost every phone from the last 8 years; krot-arm32.apk is for older phones. Each release lists the SHA-256 of every APK in SHA256SUMS.txt, so you can check the file.
+
+Official site: https://krotvpn.org
 
 No source code is published here.
